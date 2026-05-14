@@ -1,7 +1,7 @@
 # Confidence Intervals for Business Analytics
 
-**Published:** 2024-04-20
-**Medium:** [https://medium.com/@kyle-t-jones/confidence-intervals-for-business-analytics-c3a1605bfb55](https://medium.com/@kyle-t-jones/confidence-intervals-for-business-analytics-c3a1605bfb55)
+Published: 2024-04-20
+Medium: [https://medium.com/@kyle-t-jones/confidence-intervals-for-business-analytics-c3a1605bfb55](https://medium.com/@kyle-t-jones/confidence-intervals-for-business-analytics-c3a1605bfb55)
 
 ## About
 
