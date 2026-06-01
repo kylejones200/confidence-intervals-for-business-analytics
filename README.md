@@ -11,14 +11,7 @@ If I tell you that a 95% confidence interval for mean is [12.1, 17.9], that inte
 
 So if someone guesses that the team mean is 9, I would say (confidently) that they are wrong because 9 is not included in the confidence internval. But if they guess 15, I would say that is possible since 15 is within the range of reasonable values for the mean.
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
